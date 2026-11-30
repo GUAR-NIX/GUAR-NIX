@@ -1,120 +1,115 @@
 🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
-# Hola, soy Erick Guarnizo 👋
+# Erick Guarnizo
 
-**Ingeniero de datos: pipelines fiables, calidad de datos e infraestructura reproducible** — Ecuador 🇪🇨
+**Ingeniero de datos junior · Python, SQL, dbt, Airflow, Spark**
 
-Infraestructura · Ciberseguridad · DevOps · Datos e IA · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
+Ecuador · Abierto a puestos iniciales de ingeniería de datos, en remoto o en EE. UU./Canadá · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
-Construyo plataformas completas y las demuestro con datos medidos: redes segmentadas, identidad, automatización con
-código, detección de ataques, copias que se prueban de verdad… y, del otro lado, pipelines de datos, modelos de
-machine learning e IA aplicada con modelos locales.
+Todavía no he tenido el cargo de ingeniero de datos en una empresa. Lo que sí tengo es un portafolio público de
+pipelines de datos que diseñé, construí, probé y documenté yo mismo, y uno de ellos se ejecuta de forma programada en
+la nube. Cada cifra de esta página enlaza al archivo o a la ejecución de CI que la produjo, para que puedas
+comprobarla en vez de creerme.
 
-> *«Todo lo que se afirma, se midió.»* Cada proyecto incluye sus resultados, su documentación y lo que salió mal.
+## Cómo leer este portafolio
 
----
+- **Son proyectos independientes, no trabajo pagado.** Elegí datos públicos con problemas reales (datos tardíos,
+  duplicados, cambios de esquema, fallos silenciosos) y construí cada proyecto como esperaría que me lo pidieran en
+  un trabajo: tests, CI, decisiones de diseño por escrito y una sección sobre lo que salió mal.
+- **Se indica qué está desplegado y qué es local.** El [Observatorio laboral del Ecuador](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec)
+  corre en capas gratuitas de la nube (GitHub Actions, PostgreSQL en Neon, Streamlit Community Cloud). Los demás
+  proyectos corren en local con Docker o en emuladores (LocalStack, kind), y cada README lo dice.
+- **Los archivos grandes no están en Git.** Los modelos entrenados, los archivos de Power BI y los datos procesados
+  se publican como adjuntos de GitHub Releases y se descargan con un script que verifica su checksum.
+- **Documentación bilingüe.** Los repositorios de ingeniería de datos tienen la documentación completa en inglés
+  (`README.md`) y en español (`README.es.md`).
 
-## 🏢 Proyecto destacado: [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/README.es.md)
+## Resultados medidos
 
-**La infraestructura completa de una empresa, construida, automatizada y defendida en un solo portátil.**
-
-Proxmox VE · OPNsense (6 VLAN + VPN WireGuard) · Active Directory · PKI propia · Terraform · Ansible ·
-GitHub Actions · Docker · Prometheus + Grafana · SIEM Wazuh · Proxmox Backup Server
-
-| Lo demostrado | Medido |
+| Resultado | Evidencia |
 |---|---|
-| Servidor destruido y reconstruido solo desde git | **7 min 19 s** |
-| Ataque simulado detectado por el SIEM | **5 s** |
-| Vulnerabilidades tras un ciclo de parcheo | **−79 %** |
-| Endurecimiento de servidores (Lynis) | **63 → 83** |
-| Simulacros de recuperación ante desastres | **6 / 6** superados |
+| **20 de 20** tasas laborales oficiales reproducidas desde los microdatos y verificadas con tests en un pipeline semanal programado | [Observatorio: ejecuciones](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml) |
+| **0 duplicados y 0 mensajes perdidos** en bronze y silver tras 3 `docker kill` (2,9 millones de mensajes) | [Streaming: verificación](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/streaming-github-redpanda-spark/reports/metricas/recuperacion/verificacion.json) |
+| **41,2 millones** de viajes cargados; fuente = hechos + cuarentena, diferencia **0** en 12 meses | [Almacén de taxis: cuadre](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/dw-taxis-nyc-sqlserver/reports/tablas/cuadre_fuente.csv) |
+| **410** ejecuciones de backfill y 6.405 controles de calidad registrados | [Airflow: resultados](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/airflow-apis-postgres/reports/resultados.json) |
+| AUC **0,98 offline pero 0,50 en producción** con un join ingenuo; **0,65 en ambos** con un join bitemporal | [Almacén bitemporal: fuga](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/almacen-bitemporal/reports/fuga.json) |
+| **0 anomalías** en 21.466 versiones de Delta Lake revisadas una a una, con 434 procesos matados | [Delta ACID: campañas](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/delta-acid-concurrencia/reports/campanas.json) |
+| **92,50–99,96 %** menos páginas leídas en nueve experimentos de tuning | [Tuning SQL: experimentos](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/tuning-sqlserver-citibike/reports/tablas/experimentos_tuning.csv) |
 
-🎬 [Video de demostración (3:26)](https://youtu.be/rV9RyCcJ3Nk) ·
-📖 [Guía completa fase por fase](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/docs/GUIA-DEL-PROYECTO.md) ·
-🔎 [Informe del incidente simulado](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/docs/incidents/INC-0001.md)
+## Proyectos destacados
 
----
+### [Observatorio laboral del Ecuador](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/observatorio-laboral-ec/README.es.md) · plataforma de datos automatizada
 
-## 📊 Proyecto destacado de datos: [Observatorio laboral del Ecuador](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/observatorio-laboral-ec/README.es.md)
+[![CI](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec.yml)
+[![Pipeline semanal](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml)
 
-**De los microdatos de la encuesta de empleo del INEC a un modelo de machine learning desplegado públicamente.**
+Microdatos públicos de la encuesta de empleo cargados en PostgreSQL y modelados con dbt, programados cada semana en
+GitHub Actions sobre capas gratuitas de la nube: modelos dbt incrementales, 37 tests de dbt que bloquean la
+publicación, controles de frescura, una API en contenedor y una app pública.
 
-Python · PostgreSQL (Neon) · dbt · GitHub Actions · Power BI · LightGBM + SHAP · FastAPI · Docker · MLflow · Streamlit
+[App en vivo](https://observatorio-laboral-ec.streamlit.app) ·
+[Código](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec/src/observatorio) ·
+[Modelos dbt](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec/dbt) ·
+[Tests](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec/tests) ·
+[Arquitectura](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/observatorio-laboral-ec/README.es.md#arquitectura) ·
+[Decisiones](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec/docs/adr)
 
-| Lo demostrado | Medido |
-|---|---|
-| Tasas oficiales del INEC reproducidas desde los microdatos | **20 de 20**, al décimo (5 meses) |
-| Modelo de informalidad en 6 meses que nunca vio | **AUC 0,910** · tasa estimada a 0,4 pp de la real |
-| Pronóstico del desempleo con backtesting | **0,24 pp** de error, 26 % mejor que la referencia |
-| Tests automáticos | **58** de Python y **37** de dbt (estos, en el pipeline semanal) |
-| Coste de la plataforma | **0 USD** |
+### [Streaming de actividad de GitHub](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/streaming-github-redpanda-spark/README.es.md) · Redpanda, Spark, Delta Lake
 
-🧮 [App en vivo](https://observatorio-laboral-ec.streamlit.app) ·
-📈 [Tablero público](https://datastudio.google.com/reporting/a932a4c2-ecc6-4148-afd1-df75157ebdb0) ·
-📖 [Guía paso a paso](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/observatorio-laboral-ec/docs/GUIA_PASO_A_PASO.md)
+[![CI](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/streaming-github-redpanda-spark.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/streaming-github-redpanda-spark.yml)
 
----
+11,4 millones de eventos públicos reproducidos por las capas bronze, silver y gold con ventanas por tiempo de evento,
+deduplicación acotada y escrituras idempotentes. Corre en local, en un solo nodo.
 
-## 📂 Portafolio
+[Código](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/src/streaming_gh) ·
+[Tests](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/tests) ·
+[Mediciones](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/reports)
 
-| Proyecto | De qué trata | Tecnologías |
+## Lo que ya puedo aportar a un equipo
+
+- **Pipelines que se pueden ejecutar dos veces.** Cargas idempotentes, marcas de agua, cambios atómicos de partición y backfills que se reanudan.
+- **Datos que cuadran.** Totales de control contra la fuente, cuarentena con el motivo y tests que detienen la publicación.
+- **Operar la infraestructura de abajo.** Terraform, Ansible, Docker, CI y simulacros de recuperación, en
+  [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/README.es.md): un servidor de laboratorio reconstruido desde Git en 7 min 19 s y 6 de 6 simulacros superados.
+- **Decisiones por escrito.** Registros de decisiones de arquitectura, lo que falló y cómo se midió cada resultado.
+
+## Lo que quiero aprender en el trabajo
+
+Trabajar con datos de producción que pertenecen a otros equipos, guardias y respuesta a incidentes en pipelines, y
+gestión de costes en un almacén gestionado en la nube (Snowflake, BigQuery o Databricks). Son las partes que un
+portafolio individual no puede enseñar.
+
+## Más proyectos de ingeniería de datos
+
+| Proyecto | Tecnologías | Medido |
 |---|---|---|
-| 🏢 [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/README.es.md) | Infraestructura empresarial completa: red, identidad, IaC, SIEM y recuperación ante desastres | Proxmox, OPNsense, AD, Terraform, Ansible, Wazuh |
-| ☁️ [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/README.es.md) | Ingeniería de datos y cloud: el observatorio laboral de punta a punta, CDC, almacén bitemporal, pruebas ACID y de rendimiento de lakehouse, orquestación, streaming, Kubernetes y serverless | dbt, LightGBM, FastAPI, Airflow, Dagster, Spark, Delta Lake, Iceberg + Trino, DuckDB, Helm, AWS + Terraform |
-| 🤖 [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA/blob/main/README.es.md) | IA aplicada con LLM locales: agente con herramientas, RAG de la ley laboral del Ecuador, extracción de facturas | Ollama, RAG, Python |
-| 📈 [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML/blob/main/README.es.md) | Machine learning con datos reales: CLV, demanda, fraude, visión por computadora, recomendador | scikit-learn, Python, Jupyter |
-| 🗄️ [PORTAFOLIO-SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/README.es.md) | Data warehouses con SCD2 y carga incremental, grafos, RFM y cohortes, tuning de rendimiento | SQL Server, PostgreSQL |
-| 🐍 [PORTAFOLIO-PYTHON](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON/blob/main/README.es.md) | Análisis de datos públicos: clima de Ecuador, mercado laboral ENEMDU, sismicidad, criminalidad | Python, pandas, Jupyter |
+| [Almacén bitemporal](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/almacen-bitemporal/README.es.md) | DuckDB, Hypothesis, scikit-learn | Incremental = reconstrucción completa en 2.000 historias aleatorias; 0,66 s frente a 18,6 s por día con 200.000 clientes |
+| [CDC desde Wikipedia en vivo](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/cdc-wikipedia-delta/README.es.md) | Replicación lógica de PostgreSQL, Delta Lake | 167.793 cambios en vivo, 9 fallos inyectados, 0 filas distintas |
+| [Delta Lake ACID bajo fuego](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/delta-acid-concurrencia/README.es.md) | delta-rs, multiprocessing, PostgreSQL | 434 procesos matados, 0 anomalías; write skew medido |
+| [Laboratorio de rendimiento de lakehouse](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/laboratorio-rendimiento-lakehouse/README.es.md) | TPC-H SF10, DuckDB, DataFusion, Delta Lake | 22 consultas con resultados idénticos en 32 combinaciones de diseño y motor |
+| [Ingesta programada](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/airflow-apis-postgres/README.es.md) | Airflow, PostgreSQL, Docker Compose | 384 ejecuciones diarias y 26 anuales, con controles que detienen el DAG |
+| [Lakehouse](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/lakehouse-iceberg-trino-nessie/README.es.md) | Iceberg, Trino, Nessie, MinIO | Un día defectuoso falla 3 de 7 controles y nunca llega a `main` |
+| [Stack de datos por assets](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/modern-data-stack-dagster-dbt/README.es.md) | Dagster, dbt, DuckDB, MinIO | 177,5 millones de observaciones, 45 controles de calidad |
+| [Almacén de taxis de NYC](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/dw-taxis-nyc-sqlserver/README.es.md) | SQL Server, columnstore, particionado | `SWITCH` de partición en 12–221 ms |
+| [Laboratorio de rendimiento SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/tuning-sqlserver-citibike/README.es.md) | SQL Server, planes de ejecución | 260 ejecuciones medidas |
+| [Alertas de sismos serverless](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/serverless-sismos-localstack/README.es.md) | Terraform, Lambda, DynamoDB (AWS emulado) | 2.080 eventos repetidos, 0 duplicados |
 
----
+## Repositorios
 
-## 🧰 Tecnologías
+| Repositorio | Enfoque |
+|---|---|
+| [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/README.es.md) | Once proyectos de ingeniería de datos y cloud |
+| [PORTAFOLIO-SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/README.es.md) | Data warehouses y tuning de consultas en SQL Server y PostgreSQL |
+| [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/README.es.md) | Laboratorio de infraestructura, seguridad y recuperación ante desastres |
+| [PORTAFOLIO-PYTHON](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON/blob/main/README.es.md) | Análisis reproducible de datos públicos |
+| [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML/blob/main/README.es.md) | Machine learning con validación temporal y APIs |
+| [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA/blob/main/README.es.md) | Aplicaciones con LLM locales evaluadas contra modelos más simples |
 
-**Infraestructura y redes**
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+## Herramientas usadas en estos repositorios
 
-**Automatización y DevOps**
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+**Lenguajes:** Python, SQL, T-SQL, Bash ·
+**Datos:** PostgreSQL, SQL Server, dbt, Airflow, Dagster, Spark, Redpanda (API de Kafka), Delta Lake, Iceberg, Trino, DuckDB ·
+**Infraestructura:** Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux ·
+**Seguridad y observabilidad:** Wazuh, Trivy, gitleaks, Prometheus, Grafana
 
-**Seguridad y observabilidad**
-![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-3595F9?style=flat-square)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
-
-**Datos, cloud e IA**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![LightGBM](https://img.shields.io/badge/LightGBM-2C7BB6?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-
----
-
-## 🎯 Cómo trabajo
-
-- **Medir antes y después**: sin línea base no hay mejora demostrable.
-- **Todo como código**: si no está en git, no existe y no se puede reconstruir.
-- **Probar lo que importa**: copias restauradas, ataques simulados, servidores destruidos a propósito.
-- **Documentar para el siguiente**: decisiones (ADR), procedimientos (runbooks) y lecciones aprendidas.
-
----
-
-*Abierto a oportunidades en infraestructura, ciberseguridad, DevOps y datos.*
+*Puedo explicar en vivo cualquiera de estos proyectos: el diseño, las decisiones y lo que cambiaría.*

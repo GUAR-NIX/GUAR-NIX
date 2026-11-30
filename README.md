@@ -2,19 +2,34 @@
 
 # Erick Guarnizo
 
-**Data Engineer focused on reliable pipelines, data quality and reproducible infrastructure.**
+**Junior Data Engineer · Python, SQL, dbt, Airflow, Spark**
 
-Ecuador · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
+Ecuador · Open to entry-level data engineering roles, remote or in the US/Canada · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
-**Featured:** [Ecuador Labor Observatory](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec), an automated data platform
-([live app](https://observatorio-laboral-ec.streamlit.app/?lang=en)) ·
-[GitHub activity streaming](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark), Kafka API, Spark and Delta Lake
+I don't have a Data Engineer job title yet. What I have is a public portfolio of data pipelines that I designed,
+built, tested and documented myself, and one of them runs on a schedule in the cloud. Every number on this page
+links to the file or CI run that produced it, so you can check it instead of taking my word for it.
 
-| Measured result | Evidence |
+## How to read this portfolio
+
+- **These are independent projects, not paid work.** I chose public datasets with real problems (late data,
+  duplicates, schema drift, silent failures) and built each project the way I would expect to be asked to at work:
+  tests, CI, written design decisions and a section on what went wrong.
+- **Deployed vs. local is stated explicitly.** The [Ecuador Labor Observatory](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec)
+  runs on free cloud tiers (GitHub Actions, PostgreSQL on Neon, Streamlit Community Cloud). The other projects run
+  locally with Docker or on emulators (LocalStack, kind), and each README says so.
+- **Large files are not in Git.** Trained models, Power BI files and processed datasets are published as GitHub
+  Release assets and downloaded with a checksum-verified script.
+- **Bilingual documentation.** The data engineering repositories have full documentation in English
+  (`README.md`) and Spanish (`README.es.md`).
+
+## Measured results
+
+| Result | Evidence |
 |---|---|
-| **20 of 20** official labor rates reproduced and tested by a weekly pipeline | [Observatory: runs](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml) |
-| **0 duplicates and 0 lost** in bronze and silver after 3 `docker kill` (2.9 million messages) | [Streaming: verification](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/streaming-github-redpanda-spark/reports/metricas/recuperacion/verificacion.json) |
-| **41.2 million** trips loaded; source = fact + quarantine, difference **0** in 12 months | [Taxi warehouse: reconciliation](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/dw-taxis-nyc-sqlserver/reports/tablas/cuadre_fuente.csv) |
+| **20 of 20** official labor rates reproduced from survey microdata and checked by tests in a scheduled weekly pipeline | [Observatory: pipeline runs](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml) |
+| **0 duplicates and 0 lost messages** in bronze and silver after 3 `docker kill` (2.9 million messages) | [Streaming: verification](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/streaming-github-redpanda-spark/reports/metricas/recuperacion/verificacion.json) |
+| **41.2 million** trips loaded; source = fact + quarantine, difference **0** across 12 months | [Taxi warehouse: reconciliation](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/dw-taxis-nyc-sqlserver/reports/tablas/cuadre_fuente.csv) |
 | **410** backfill runs and 6,405 logged quality checks | [Airflow: results](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/airflow-apis-postgres/reports/resultados.json) |
 | AUC **0.98 offline but 0.50 in production** with a naive join; **0.65 in both** with a bitemporal join | [Bitemporal warehouse: leakage](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/almacen-bitemporal/reports/fuga.json) |
 | **0 anomalies** in 21,466 Delta Lake versions checked one by one, with 434 processes killed | [Delta ACID: campaigns](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/delta-acid-concurrencia/reports/campanas.json) |
@@ -27,8 +42,9 @@ Ecuador · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 [![CI](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec.yml)
 [![Weekly pipeline](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/observatorio-laboral-ec-pipeline.yml)
 
-Public survey microdata to PostgreSQL and dbt, run every week by GitHub Actions on free cloud tiers: incremental dbt,
-37 dbt tests with audited publication, freshness checks, a containerized API and a public app.
+Public survey microdata loaded into PostgreSQL and modeled with dbt, scheduled weekly on GitHub Actions on free cloud
+tiers: incremental dbt models, 37 dbt tests that block publication, freshness checks, a containerized API and a
+public app.
 
 [Live app](https://observatorio-laboral-ec.streamlit.app/?lang=en) ·
 [Code](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/observatorio-laboral-ec/src/observatorio) ·
@@ -41,22 +57,27 @@ Public survey microdata to PostgreSQL and dbt, run every week by GitHub Actions 
 
 [![CI](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/streaming-github-redpanda-spark.yml/badge.svg)](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/actions/workflows/streaming-github-redpanda-spark.yml)
 
-11.4 million public events replayed through bronze, silver and gold layers with event-time windows, bounded deduplication
-and idempotent writes. Local, on one node.
+11.4 million public events replayed through bronze, silver and gold layers with event-time windows, bounded
+deduplication and idempotent writes. Runs locally on one node.
 
 [Code](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/src/streaming_gh) ·
 [Tests](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/tests) ·
 [Measurements](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/streaming-github-redpanda-spark/reports)
 
-## What I bring to a team
+## What I can already do on a team
 
-- **Pipelines that can run twice.** Idempotent loads, watermarks, atomic partition switches and backfills that resume.
-- **Data that reconciles.** Control totals against the source, quarantine with the reason, and tests that stop publication.
-- **Infrastructure I can operate.** Terraform, Ansible, Docker, CI and recovery drills, shown in
+- **Build pipelines that can run twice.** Idempotent loads, watermarks, atomic partition switches and backfills that resume.
+- **Make data reconcile.** Control totals against the source, quarantine with a reason, and tests that stop publication.
+- **Operate the infrastructure underneath.** Terraform, Ansible, Docker, CI and recovery drills, shown in
   [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB): a lab server rebuilt from Git in 7 min 19 s and 6 of 6 recovery drills passed.
-- **Decisions in writing.** Architecture decision records, what failed and how each result was measured.
+- **Write decisions down.** Architecture decision records, what failed and how each result was measured.
 
-## More data engineering work
+## What I want to learn next on the job
+
+Working with production data owned by other teams, on-call and incident response for pipelines, and cost management
+on a managed cloud warehouse (Snowflake, BigQuery or Databricks). These are the parts a solo portfolio cannot teach.
+
+## More data engineering projects
 
 | Project | Stack | Measured |
 |---|---|---|
@@ -71,16 +92,14 @@ and idempotent writes. Local, on one node.
 | [SQL performance lab](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/tree/main/tuning-sqlserver-citibike) | SQL Server, execution plans | 260 measured runs |
 | [Serverless earthquake alerts](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/serverless-sismos-localstack) | Terraform, Lambda, DynamoDB (AWS emulated) | 2,080 repeated events, 0 duplicates |
 
-Except for the observatory, these run locally or on emulators; each repository states what was deployed and what was not.
-
 ## Repositories
 
 | Repository | Focus |
 |---|---|
 | [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD) | Eleven data engineering and cloud projects |
 | [PORTAFOLIO-SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL) | Data warehouses and query tuning in SQL Server and PostgreSQL |
-| [PORTAFOLIO-PYTHON](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON) | Reproducible analysis of public data |
 | [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB) | Infrastructure, security and disaster recovery lab |
+| [PORTAFOLIO-PYTHON](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON) | Reproducible analysis of public data |
 | [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML) | Machine learning with temporal validation and APIs |
 | [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA) | Local LLM applications evaluated against baselines |
 
@@ -91,4 +110,4 @@ Except for the observatory, these run locally or on emulators; each repository s
 **Infrastructure:** Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux ·
 **Security and observability:** Wazuh, Trivy, gitleaks, Prometheus, Grafana
 
-Documentation inside the projects is mostly in Spanish; every project page has an English version or summary.
+*I can walk through any of these projects live: the design, the trade-offs and what I would change.*

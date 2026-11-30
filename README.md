@@ -16,6 +16,8 @@ Ecuador · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 | **0 duplicates and 0 lost** in bronze and silver after 3 `docker kill` (2.9 million messages) | [Streaming: verification](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/streaming-github-redpanda-spark/reports/metricas/recuperacion/verificacion.json) |
 | **41.2 million** trips loaded; source = fact + quarantine, difference **0** in 12 months | [Taxi warehouse: reconciliation](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/dw-taxis-nyc-sqlserver/reports/tablas/cuadre_fuente.csv) |
 | **410** backfill runs and 6,405 logged quality checks | [Airflow: results](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/airflow-apis-postgres/reports/resultados.json) |
+| AUC **0.98 offline but 0.50 in production** with a naive join; **0.65 in both** with a bitemporal join | [Bitemporal warehouse: leakage](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/almacen-bitemporal/reports/fuga.json) |
+| **0 anomalies** in 21,466 Delta Lake versions checked one by one, with 434 processes killed | [Delta ACID: campaigns](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/delta-acid-concurrencia/reports/campanas.json) |
 | **92.50–99.96%** fewer pages read in nine query tuning experiments | [SQL tuning: experiments](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/tuning-sqlserver-citibike/reports/tablas/experimentos_tuning.csv) |
 
 ## Featured projects
@@ -58,6 +60,10 @@ and idempotent writes. Local, on one node.
 
 | Project | Stack | Measured |
 |---|---|---|
+| [Bitemporal warehouse](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/almacen-bitemporal) | DuckDB, Hypothesis, scikit-learn | Incremental = full rebuild on 2,000 random histories; 0.66 s vs 18.6 s per day at 200,000 customers |
+| [CDC from live Wikipedia](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/cdc-wikipedia-delta) | PostgreSQL logical replication, Delta Lake | 167,793 live changes, 9 injected failures, 0 rows different |
+| [Delta Lake ACID under fire](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/delta-acid-concurrencia) | delta-rs, multiprocessing, PostgreSQL | 434 processes killed, 0 anomalies; write skew measured |
+| [Lakehouse performance lab](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/laboratorio-rendimiento-lakehouse) | TPC-H SF10, DuckDB, DataFusion, Delta Lake | 22 queries with identical results in 32 layout and engine combinations |
 | [Scheduled ingestion](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/airflow-apis-postgres) | Airflow, PostgreSQL, Docker Compose | 384 daily and 26 yearly runs, with checks that stop the DAG |
 | [Lakehouse](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/lakehouse-iceberg-trino-nessie) | Iceberg, Trino, Nessie, MinIO | A defective day fails 3 of 7 checks and never reaches `main` |
 | [Asset-based data stack](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/tree/main/modern-data-stack-dagster-dbt) | Dagster, dbt, DuckDB, MinIO | 177.5 million observations, 45 quality checks |
@@ -71,7 +77,7 @@ Except for the observatory, these run locally or on emulators; each repository s
 
 | Repository | Focus |
 |---|---|
-| [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD) | Seven data engineering and cloud projects |
+| [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD) | Eleven data engineering and cloud projects |
 | [PORTAFOLIO-SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL) | Data warehouses and query tuning in SQL Server and PostgreSQL |
 | [PORTAFOLIO-PYTHON](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON) | Reproducible analysis of public data |
 | [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB) | Infrastructure, security and disaster recovery lab |

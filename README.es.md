@@ -60,7 +60,7 @@ Python · PostgreSQL (Neon) · dbt · GitHub Actions · Power BI · LightGBM + S
 | Proyecto | De qué trata | Tecnologías |
 |---|---|---|
 | 🏢 [ANDES-HOMELAB](https://github.com/GUAR-NIX/ANDES-HOMELAB/blob/main/README.es.md) | Infraestructura empresarial completa: red, identidad, IaC, SIEM y recuperación ante desastres | Proxmox, OPNsense, AD, Terraform, Ansible, Wazuh |
-| ☁️ [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/README.es.md) | Ingeniería de datos y cloud: el observatorio laboral de punta a punta, orquestación, streaming, lakehouse, Kubernetes y serverless | dbt, LightGBM, FastAPI, Airflow, Dagster, Spark, Iceberg + Trino, Helm, AWS + Terraform |
+| ☁️ [PORTAFOLIO-CLOUD](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/blob/main/README.es.md) | Ingeniería de datos y cloud: el observatorio laboral de punta a punta, CDC, almacén bitemporal, pruebas ACID y de rendimiento de lakehouse, orquestación, streaming, Kubernetes y serverless | dbt, LightGBM, FastAPI, Airflow, Dagster, Spark, Delta Lake, Iceberg + Trino, DuckDB, Helm, AWS + Terraform |
 | 🤖 [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA/blob/main/README.es.md) | IA aplicada con LLM locales: agente con herramientas, RAG de la ley laboral del Ecuador, extracción de facturas | Ollama, RAG, Python |
 | 📈 [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML/blob/main/README.es.md) | Machine learning con datos reales: CLV, demanda, fraude, visión por computadora, recomendador | scikit-learn, Python, Jupyter |
 | 🗄️ [PORTAFOLIO-SQL](https://github.com/GUAR-NIX/PORTAFOLIO-SQL/blob/main/README.es.md) | Data warehouses con SCD2 y carga incremental, grafos, RFM y cohortes, tuning de rendimiento | SQL Server, PostgreSQL |

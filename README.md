@@ -20,8 +20,8 @@ links to the file or CI run that produced it, so you can check it instead of tak
   locally with Docker or on emulators (LocalStack, kind), and each README says so.
 - **Large files are not in Git.** Trained models, Power BI files and processed datasets are published as GitHub
   Release assets and downloaded with a checksum-verified script.
-- **Bilingual documentation.** The data engineering repositories have full documentation in English
-  (`README.md`) and Spanish (`README.es.md`).
+- **Bilingual documentation.** Every repository has its READMEs in full in English (`README.md`) and
+  Spanish (`README.es.md`).
 
 ## Measured results
 

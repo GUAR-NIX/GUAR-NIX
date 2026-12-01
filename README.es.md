@@ -21,8 +21,8 @@ comprobarla en vez de creerme.
   proyectos corren en local con Docker o en emuladores (LocalStack, kind), y cada README lo dice.
 - **Los archivos grandes no están en Git.** Los modelos entrenados, los archivos de Power BI y los datos procesados
   se publican como adjuntos de GitHub Releases y se descargan con un script que verifica su checksum.
-- **Documentación bilingüe.** Los repositorios de ingeniería de datos tienen la documentación completa en inglés
-  (`README.md`) y en español (`README.es.md`).
+- **Documentación bilingüe.** Todos los repositorios tienen sus README completos en inglés (`README.md`) y
+  en español (`README.es.md`).
 
 ## Resultados medidos
 

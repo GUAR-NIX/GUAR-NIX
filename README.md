@@ -23,6 +23,20 @@ links to the file or CI run that produced it, so you can check it instead of tak
 - **Bilingual documentation.** Every repository has its READMEs in full in English (`README.md`) and
   Spanish (`README.es.md`).
 
+## How I work with AI
+
+I build with AI coding assistants, the way many data teams already do. They write a lot of the code fast; I do the
+engineering around it:
+
+- **I decide what to build.** The problem, the data source, the architecture and the trade-offs, written down as
+  design decisions before the code.
+- **I define what "correct" means.** Reconciliation against the source, tests that block publication, failure drills
+  (`docker kill`, killed processes, defective days) and baselines that the model has to beat.
+- **I don't trust output I haven't checked.** Every number on this page comes from a test or a run I can reproduce,
+  and the READMEs report what failed, not only what worked.
+
+Pick any file in these repositories and ask me about it: why it exists, how it works and what I would change.
+
 ## Measured results
 
 | Result | Evidence |

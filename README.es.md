@@ -2,7 +2,7 @@
 
 # Erick Guarnizo
 
-**Ingeniero de datos junior · Python, SQL, dbt, Airflow, Spark**
+**Ingeniero de datos junior · Python, SQL, PostgreSQL, dbt**
 
 Ecuador · Abierto a puestos iniciales de ingeniería de datos, en remoto o en EE. UU./Canadá · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
@@ -10,6 +10,17 @@ Todavía no he tenido el cargo de ingeniero de datos en una empresa. Lo que sí 
 pipelines de datos que diseñé, construí, probé y documenté yo mismo, y uno de ellos se ejecuta de forma programada en
 la nube. Cada cifra de esta página enlaza al archivo o a la ejecución de CI que la produjo, para que puedas
 comprobarla en vez de creerme.
+
+## Cómo aprendí
+
+Llevo más de dos años aprendiendo programación y datos: estudios universitarios y cursos en línea para los
+fundamentos, y después documentación oficial y mucha práctica. Casi todo lo que hay en estos repositorios lo aprendí
+construyéndolo, cada proyecto alrededor de una herramienta o un concepto nuevo. Por eso la lista de herramientas es
+larga, pero no tengo la misma profundidad en todas; [Herramientas, según cuánto las he usado](#herramientas-según-cuánto-las-he-usado)
+dice dónde estoy con cada una.
+
+Cada proyecto tiene una guía paso a paso (`docs/GUIA_PASO_A_PASO.md`) con el porqué de cada paso y preguntas de
+entrevista con su respuesta.
 
 ## Cómo leer este portafolio
 
@@ -21,6 +32,10 @@ comprobarla en vez de creerme.
   proyectos corren en local con Docker o en emuladores (LocalStack, kind), y cada README lo dice.
 - **Los archivos grandes no están en Git.** Los modelos entrenados, los archivos de Power BI y los datos procesados
   se publican como adjuntos de GitHub Releases y se descargan con un script que verifica su checksum.
+- **Por qué algunos repositorios tienen pocos commits.** Publiqué este portafolio en noviembre de 2026. Los proyectos
+  que ya tenía se subieron en un solo commit de «primera versión», así que su historial no muestra el trabajo paso a
+  paso; sus guías explican cada paso. El [historial del observatorio laboral](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
+  muestra cómo trabajo en pasos pequeños: un commit por fase, desde la estructura del proyecto hasta la publicación.
 - **Documentación bilingüe.** Todos los repositorios tienen sus README completos en inglés (`README.md`) y
   en español (`README.es.md`).
 
@@ -120,11 +135,14 @@ portafolio individual no puede enseñar.
 | [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML/blob/main/README.es.md) | Machine learning con validación temporal y APIs |
 | [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA/blob/main/README.es.md) | Aplicaciones con LLM locales evaluadas contra modelos más simples |
 
-## Herramientas usadas en estos repositorios
+## Herramientas, según cuánto las he usado
 
-**Lenguajes:** Python, SQL, T-SQL, Bash ·
-**Datos:** PostgreSQL, SQL Server, dbt, Airflow, Dagster, Spark, Redpanda (API de Kafka), Delta Lake, Iceberg, Trino, DuckDB ·
-**Infraestructura:** Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux ·
-**Seguridad y observabilidad:** Wazuh, Trivy, gitleaks, Prometheus, Grafana
+| Nivel | Herramientas |
+|---|---|
+| **A diario: en casi todos los proyectos** | Python (pandas, pytest), SQL, Git, GitHub Actions |
+| **Usadas en más de un proyecto** | PostgreSQL, SQL Server (T-SQL), DuckDB, dbt, Docker, Delta Lake, Terraform, FastAPI, Streamlit, Power BI, Prometheus y Grafana, Linux y Bash |
+| **Usadas en un solo proyecto, para aprender cómo funcionan** | Airflow, Dagster, Spark, Redpanda (API de Kafka), Iceberg, Trino, Nessie, Kubernetes, Ansible, Wazuh |
+| **Fuera de la ingeniería de datos** | Machine learning (scikit-learn, LightGBM, PyTorch) y LLM locales (Ollama), en PORTAFOLIO-ML y PORTAFOLIO-IA |
 
-*Puedo explicar en vivo cualquiera de estos proyectos: el diseño, las decisiones y lo que cambiaría.*
+*Si solo hay tiempo para una conversación, pregúntame por el observatorio laboral: Python, SQL, PostgreSQL y dbt en un
+pipeline que se ejecuta cada semana.*

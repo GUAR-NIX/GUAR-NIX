@@ -2,13 +2,24 @@
 
 # Erick Guarnizo
 
-**Junior Data Engineer · Python, SQL, dbt, Airflow, Spark**
+**Junior Data Engineer · Python, SQL, PostgreSQL, dbt**
 
 Ecuador · Open to entry-level data engineering roles, remote or in the US/Canada · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
 I don't have a Data Engineer job title yet. What I have is a public portfolio of data pipelines that I designed,
 built, tested and documented myself, and one of them runs on a schedule in the cloud. Every number on this page
 links to the file or CI run that produced it, so you can check it instead of taking my word for it.
+
+## How I learned
+
+I have been learning programming and data for more than two years: university studies and online courses for the
+fundamentals, then official documentation and a lot of practice. Most of what is in these repositories I learned by
+building it, each project around one new tool or concept. That is why the list of tools is long but my depth is not
+the same in all of them; [Tools, by how much I have used them](#tools-by-how-much-i-have-used-them) says where I
+stand with each one.
+
+Each project has a step-by-step guide (`docs/GUIA_PASO_A_PASO.md`, in Spanish) with the reasoning behind every step
+and interview questions with their answers.
 
 ## How to read this portfolio
 
@@ -20,6 +31,10 @@ links to the file or CI run that produced it, so you can check it instead of tak
   locally with Docker or on emulators (LocalStack, kind), and each README says so.
 - **Large files are not in Git.** Trained models, Power BI files and processed datasets are published as GitHub
   Release assets and downloaded with a checksum-verified script.
+- **Why some repositories have few commits.** I published this portfolio in November 2026. Projects I already had
+  went up in a single "first version" commit, so their history does not show the work step by step; their guides
+  explain each step. The [labor observatory's history](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
+  shows how I work in small steps: one commit per phase, from the project structure to publication.
 - **Bilingual documentation.** Every repository has its READMEs in full in English (`README.md`) and
   Spanish (`README.es.md`).
 
@@ -117,11 +132,14 @@ on a managed cloud warehouse (Snowflake, BigQuery or Databricks). These are the 
 | [PORTAFOLIO-ML](https://github.com/GUAR-NIX/PORTAFOLIO-ML) | Machine learning with temporal validation and APIs |
 | [PORTAFOLIO-IA](https://github.com/GUAR-NIX/PORTAFOLIO-IA) | Local LLM applications evaluated against baselines |
 
-## Tools used in these repositories
+## Tools, by how much I have used them
 
-**Languages:** Python, SQL, T-SQL, Bash ·
-**Data:** PostgreSQL, SQL Server, dbt, Airflow, Dagster, Spark, Redpanda (Kafka API), Delta Lake, Iceberg, Trino, DuckDB ·
-**Infrastructure:** Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux ·
-**Security and observability:** Wazuh, Trivy, gitleaks, Prometheus, Grafana
+| Level | Tools |
+|---|---|
+| **Every day: in almost every project** | Python (pandas, pytest), SQL, Git, GitHub Actions |
+| **Used in more than one project** | PostgreSQL, SQL Server (T-SQL), DuckDB, dbt, Docker, Delta Lake, Terraform, FastAPI, Streamlit, Power BI, Prometheus and Grafana, Linux and Bash |
+| **Used in a single project, to learn how it works** | Airflow, Dagster, Spark, Redpanda (Kafka API), Iceberg, Trino, Nessie, Kubernetes, Ansible, Wazuh |
+| **Outside data engineering** | Machine learning (scikit-learn, LightGBM, PyTorch) and local LLMs (Ollama), in PORTAFOLIO-ML and PORTAFOLIO-IA |
 
-*I can walk through any of these projects live: the design, the trade-offs and what I would change.*
+*If you have time for only one conversation, ask me about the labor observatory: Python, SQL, PostgreSQL and dbt in a
+pipeline that runs every week.*

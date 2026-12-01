@@ -4,7 +4,7 @@
 
 **Data engineering skills · Python, SQL, PostgreSQL, dbt**
 
-Ecuador · Open to entry-level data engineering roles, remote or in the US/Canada · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
+Ecuador · Open to entry-level data engineering roles, in Ecuador or remote · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
 I don't have a Data Engineer job title yet; my work experience so far is a 4-month IT support internship at Ecuador's
 customs service (SENAE, June–September 2025). What I have is a public portfolio of data pipelines that I designed,

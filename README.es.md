@@ -4,7 +4,7 @@
 
 **Conocimientos en ingeniería de datos · Python, SQL, PostgreSQL, dbt**
 
-Ecuador · Abierto a puestos iniciales de ingeniería de datos, en remoto o en EE. UU./Canadá · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
+Ecuador · Abierto a puestos iniciales de ingeniería de datos, en Ecuador o en remoto · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
 Todavía no he tenido el cargo de ingeniero de datos en una empresa; mi experiencia laboral hasta ahora es una pasantía
 de 4 meses en soporte técnico en el Servicio Nacional de Aduana del Ecuador (SENAE, junio a septiembre de 2025). Lo que

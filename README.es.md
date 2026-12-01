@@ -24,6 +24,21 @@ comprobarla en vez de creerme.
 - **Documentación bilingüe.** Todos los repositorios tienen sus README completos en inglés (`README.md`) y
   en español (`README.es.md`).
 
+## Cómo trabajo con IA
+
+Construyo con asistentes de IA para programar, como ya lo hacen muchos equipos de datos. Ellos escriben mucho código
+rápido; yo hago la ingeniería alrededor:
+
+- **Decido qué construir.** El problema, la fuente de datos, la arquitectura y los compromisos, escritos como
+  decisiones de diseño antes del código.
+- **Defino qué significa "correcto".** Cuadre contra la fuente, tests que bloquean la publicación, simulacros de
+  fallo (`docker kill`, procesos terminados a la fuerza, días con datos defectuosos) y baselines que el modelo tiene
+  que superar.
+- **No confío en un resultado que no he verificado.** Cada número de esta página sale de un test o una ejecución que
+  puedo reproducir, y los README cuentan lo que falló, no solo lo que funcionó.
+
+Elige cualquier archivo de estos repositorios y pregúntame por él: por qué existe, cómo funciona y qué cambiaría.
+
 ## Resultados medidos
 
 | Resultado | Evidencia |

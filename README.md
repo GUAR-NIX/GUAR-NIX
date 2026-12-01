@@ -2,7 +2,7 @@
 
 # Erick Guarnizo
 
-**Junior Data Engineer · Python, SQL, PostgreSQL, dbt**
+**Data engineering skills · Python, SQL, PostgreSQL, dbt**
 
 Ecuador · Open to entry-level data engineering roles, remote or in the US/Canada · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
@@ -31,9 +31,9 @@ and interview questions with their answers.
   locally with Docker or on emulators (LocalStack, kind), and each README says so.
 - **Large files are not in Git.** Trained models, Power BI files and processed datasets are published as GitHub
   Release assets and downloaded with a checksum-verified script.
-- **Why some repositories have few commits.** I published this portfolio in November 2026. Projects I already had
-  went up in a single "first version" commit, so their history does not show the work step by step; their guides
-  explain each step. The [labor observatory's history](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
+- **Why some repositories have few commits.** I worked on the first projects locally, on my own computer, and
+  published them to GitHub in November 2026 with a single "first version" commit per repository, so their history
+  does not show the work step by step; their guides explain each step. The [labor observatory's history](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
   shows how I work in small steps: one commit per phase, from the project structure to publication.
 - **Bilingual documentation.** Every repository has its READMEs in full in English (`README.md`) and
   Spanish (`README.es.md`).

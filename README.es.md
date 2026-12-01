@@ -2,7 +2,7 @@
 
 # Erick Guarnizo
 
-**Ingeniero de datos junior · Python, SQL, PostgreSQL, dbt**
+**Conocimientos en ingeniería de datos · Python, SQL, PostgreSQL, dbt**
 
 Ecuador · Abierto a puestos iniciales de ingeniería de datos, en remoto o en EE. UU./Canadá · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
@@ -32,9 +32,9 @@ entrevista con su respuesta.
   proyectos corren en local con Docker o en emuladores (LocalStack, kind), y cada README lo dice.
 - **Los archivos grandes no están en Git.** Los modelos entrenados, los archivos de Power BI y los datos procesados
   se publican como adjuntos de GitHub Releases y se descargan con un script que verifica su checksum.
-- **Por qué algunos repositorios tienen pocos commits.** Publiqué este portafolio en noviembre de 2026. Los proyectos
-  que ya tenía se subieron en un solo commit de «primera versión», así que su historial no muestra el trabajo paso a
-  paso; sus guías explican cada paso. El [historial del observatorio laboral](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
+- **Por qué algunos repositorios tienen pocos commits.** Los primeros proyectos los trabajé en local, en mi
+  computadora, y los publiqué en GitHub en noviembre de 2026 con un solo commit de «primera versión» por repositorio,
+  así que su historial no muestra el trabajo paso a paso; sus guías explican cada paso. El [historial del observatorio laboral](https://github.com/GUAR-NIX/PORTAFOLIO-CLOUD/commits/main/observatorio-laboral-ec)
   muestra cómo trabajo en pasos pequeños: un commit por fase, desde la estructura del proyecto hasta la publicación.
 - **Documentación bilingüe.** Todos los repositorios tienen sus README completos en inglés (`README.md`) y
   en español (`README.es.md`).

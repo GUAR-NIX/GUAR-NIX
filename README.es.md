@@ -6,17 +6,37 @@
 
 Ecuador · Abierto a puestos iniciales de ingeniería de datos, en remoto o en EE. UU./Canadá · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
-Todavía no he tenido el cargo de ingeniero de datos en una empresa. Lo que sí tengo es un portafolio público de
-pipelines de datos que diseñé, construí, probé y documenté yo mismo, y uno de ellos se ejecuta de forma programada en
-la nube. Cada cifra de esta página enlaza al archivo o a la ejecución de CI que la produjo, para que puedas
+Todavía no he tenido el cargo de ingeniero de datos en una empresa; mi experiencia laboral hasta ahora es una pasantía
+de 4 meses en soporte técnico en el Servicio Nacional de Aduana del Ecuador (SENAE, junio a septiembre de 2025). Lo que
+sí tengo es un portafolio público de pipelines de datos que diseñé, construí, probé y documenté yo mismo, y uno de
+ellos se ejecuta de forma programada en la nube. Cada cifra de esta página enlaza al archivo o a la ejecución de CI que la produjo, para que puedas
 comprobarla en vez de creerme.
 
 ## Cómo aprendí
 
-Llevo más de dos años aprendiendo programación y datos: estudios universitarios y cursos en línea para los
-fundamentos, y después documentación oficial y mucha práctica. Casi todo lo que hay en estos repositorios lo aprendí
-construyéndolo, cada proyecto alrededor de una herramienta o un concepto nuevo. Por eso la lista de herramientas es
-larga, pero no tengo la misma profundidad en todas; [Herramientas, según cuánto las he usado](#herramientas-según-cuánto-las-he-usado)
+Llevo más de dos años aprendiendo programación y datos, de tres formas.
+
+**Universidad.** Ingeniería en Sistemas en la Universidad ECOTEC (2022–2026, me gradúo en diciembre de 2026). Desde
+diciembre de 2026 también estudio la Maestría en Inteligencia de Negocios y Ciencia de Datos en la Universidad Espíritu
+Santo (UEES).
+
+**Cursos en línea**, en el orden en que los terminé. Los ID de las credenciales están en mi
+[perfil de LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4).
+
+| Fecha | Certificado | Emisor |
+|---|---|---|
+| nov. 2024 | CCNA: Introduction to Networks | Cisco |
+| dic. 2024 | SQL – Principiante a Avanzado | Udemy |
+| ene. 2025 | Hacking Ético y Ciberseguridad | Udemy |
+| may. 2026 | Networking para Redes IP · Seguridad Informática | Udemy |
+| jul. 2026 | Google Data Analytics Professional Certificate | Google |
+| ago. 2026 | IBM Machine Learning Professional Certificate | IBM |
+| sept. 2026 | Inteligencia Artificial | EBAC |
+| oct. 2026 | Microsoft Office Specialist: Excel Associate (Office 2019) | Microsoft |
+
+**Construyendo proyectos.** Casi todo lo que hay en estos repositorios lo aprendí construyéndolo, con la documentación
+oficial, cada proyecto alrededor de una herramienta o un concepto nuevo. Por eso la lista de herramientas es larga,
+pero no tengo la misma profundidad en todas; [Herramientas, según cuánto las he usado](#herramientas-según-cuánto-las-he-usado)
 dice dónde estoy con cada una.
 
 Cada proyecto tiene una guía paso a paso (`docs/GUIA_PASO_A_PASO.md`) con el porqué de cada paso y preguntas de

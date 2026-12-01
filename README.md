@@ -6,17 +6,35 @@
 
 Ecuador · Open to entry-level data engineering roles, remote or in the US/Canada · [LinkedIn](https://www.linkedin.com/in/erick-g-571a7b3b4)
 
-I don't have a Data Engineer job title yet. What I have is a public portfolio of data pipelines that I designed,
+I don't have a Data Engineer job title yet; my work experience so far is a 4-month IT support internship at Ecuador's
+customs service (SENAE, June–September 2025). What I have is a public portfolio of data pipelines that I designed,
 built, tested and documented myself, and one of them runs on a schedule in the cloud. Every number on this page
 links to the file or CI run that produced it, so you can check it instead of taking my word for it.
 
 ## How I learned
 
-I have been learning programming and data for more than two years: university studies and online courses for the
-fundamentals, then official documentation and a lot of practice. Most of what is in these repositories I learned by
-building it, each project around one new tool or concept. That is why the list of tools is long but my depth is not
-the same in all of them; [Tools, by how much I have used them](#tools-by-how-much-i-have-used-them) says where I
-stand with each one.
+I have been learning programming and data for more than two years, in three ways.
+
+**University.** Systems Engineering at Universidad ECOTEC (2022–2026, graduating in December 2026). Since December
+2026 I am also studying a master's in Business Intelligence and Data Science at Universidad Espíritu Santo (UEES).
+
+**Online courses**, in the order I completed them. Credential IDs are on my
+[LinkedIn profile](https://www.linkedin.com/in/erick-g-571a7b3b4).
+
+| Date | Certificate | Issuer |
+|---|---|---|
+| Nov 2024 | CCNA: Introduction to Networks | Cisco |
+| Dec 2024 | SQL – Principiante a Avanzado | Udemy |
+| Jan 2025 | Hacking Ético y Ciberseguridad | Udemy |
+| May 2026 | Networking para Redes IP · Seguridad Informática | Udemy |
+| Jul 2026 | Google Data Analytics Professional Certificate | Google |
+| Aug 2026 | IBM Machine Learning Professional Certificate | IBM |
+| Sep 2026 | Inteligencia Artificial | EBAC |
+| Oct 2026 | Microsoft Office Specialist: Excel Associate (Office 2019) | Microsoft |
+
+**Building projects.** Most of what is in these repositories I learned by building it, from official documentation,
+each project around one new tool or concept. That is why the list of tools is long but my depth is not the same in all
+of them; [Tools, by how much I have used them](#tools-by-how-much-i-have-used-them) says where I stand with each one.
 
 Each project has a step-by-step guide (`docs/GUIA_PASO_A_PASO.md`, in Spanish) with the reasoning behind every step
 and interview questions with their answers.
